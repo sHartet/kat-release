@@ -1,0 +1,16 @@
+# 待审核目录只保留在本地，绝不上传 Gitee
+/theme - 待审核/
+/custom theme - 待审核/
+/主题素材/
+
+# 大文件由 Gitee Releases 附件分发；raw 对匿名访问大文件会要求登录
+/Release/*.apk
+/Release/theme/*.zip
+/Release/custom theme/*.zip
+
+# 生成过程中的临时文件
+*.part
+*.tmp
+__pycache__/
+.DS_Store
+Thumbs.db
