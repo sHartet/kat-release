@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 5152,
-  "versionName": "0.5.152",
-  "file": "HikariCluster-0.5.152-generic.apk",
+  "versionCode": 5153,
+  "versionName": "0.5.153",
+  "file": "HikariCluster-0.5.153-generic.apk",
   "size": 26298000,
-  "sha256": "a7739d5e9caba6a57421c68202da1e637600b5af8ec4856dcc7b996fd5a36e86",
-  "tag": "v0.5.152",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.152/HikariCluster-0.5.152-generic.apk",
-  "notes": "0.5.152 主题页修复\n\n• 在线下载/本地导入的主题也显示「编辑」按钮，与「删除」并排保留。\n• 在线主题列表改为和本地一致的双列大预览网格，读取并显示主题预览图。\n• 内置主题/用户自制主题的在线空列表文案统一改为「暂无在线主题」。\n• 左侧导航「内置主题」改名为「主题」。\n• 本 APK 仍只包含 12 款本地内置原生主题，不含任何用户投稿主题包。\n• 「绯金时计·影·满幅」v3 为已审核在线用户自制主题（用户自制主题 → 在线）。",
-  "publishedAt": "2026-12-23T14:21:56Z"
+  "sha256": "9159d438fe17279c07e5b00d8c719bc3204fb963d981e6c85fef50caead8531a",
+  "tag": "v0.5.153",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.153/HikariCluster-0.5.153-generic.apk",
+  "notes": "0.5.153 用户主题页按钮整理\n\n• 「导入测试主题...」按钮移到与「本地」「在线」同一行，靠右对齐。\n• 去掉按钮右侧的说明小字。\n• 按钮名称由「添加主题文件…」改为「导入测试主题...」，点击进入主题包选择页。\n• 其余 0.5.152 修复保持：在线主题双列预览图、下载/已下载按钮、编辑+删除、暂无在线主题、左侧栏“主题”。\n• 本 APK 仍只包含 12 款本地内置原生主题，不含任何用户投稿主题包。",
+  "publishedAt": "2026-12-23T14:30:44Z"
 }
