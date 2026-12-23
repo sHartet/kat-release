@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 5150,
-  "versionName": "0.5.150",
-  "file": "HikariCluster-0.5.150-generic.apk",
+  "versionCode": 5151,
+  "versionName": "0.5.151",
+  "file": "HikariCluster-0.5.151-generic.apk",
   "size": 26293904,
-  "sha256": "206c8b1ece6b0326d670c5c3632d380ea9698fb1dbc936420d0fa4e166d6afb7",
-  "tag": "v0.5.150",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.150/HikariCluster-0.5.150-generic.apk",
-  "notes": "0.5.150 主题本地/在线分置\n\n• 内置主题、用户自制主题页面都分为「本地 / 在线」。\n• 默认保留现有 12 款本地内置主题；在线下载的主题通过校验后出现在本地。\n• 用户可「添加主题文件…」导入 .kat-theme.zip；只接受通过严格校验的完整主题包。\n• 主题导入采用 kat-theme-maker v2.1 严格布局（README 至少 400 字节、白名单目录、禁止零散文件）。\n• 用户自制主题页面支持删除本机主题。\n• 设置 → 升级 新增「检查更新」：从发布清单获取最新 APK，下载校验后交系统安装确认。\n• 修复旧版内置投稿占用固定 ID 的问题；已移出的投稿主题备份在本地待审核目录，不在本次 APK 中。",
-  "publishedAt": "2026-12-23T13:41:18Z"
+  "sha256": "b9b5dbaf53fcfa5d8cd66c2144e68582b16a586d66000cc0a57ce2492de6b6c2",
+  "tag": "v0.5.151",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.151/HikariCluster-0.5.151-generic.apk",
+  "notes": "0.5.151 主题包整理\n\n• 本 APK 只包含 12 款本地内置原生主题，不包含任何用户投稿主题包。\n• 「绯金时计·影·满幅」v3 已审核，归类为在线用户自制主题（用户自制主题 → 在线）；下载后出现在用户本地。\n• 内置主题 → 在线当前为空，内置本地仍是 12 款原生主题。\n• 内置主题、用户自制主题页面都分为「本地 / 在线」。\n• 用户可「添加主题文件…」本地导入 .kat-theme.zip；严格校验通过后才会出现在用户本地。\n• 主题导入采用 kat-theme-maker v2.1 严格布局（README 至少 400 字节、白名单目录、禁止零散文件）。\n• 设置 → 升级「检查更新」从 Gitee 发布清单获取最新 APK，下载校验后交系统确认安装。",
+  "publishedAt": "2026-12-23T14:06:15Z"
 }
