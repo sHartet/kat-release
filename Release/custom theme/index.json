@@ -1,8 +1,18 @@
 {
   "schema": "kat-theme-index/1",
   "category": "custom-online",
-  "generatedAt": "2026-12-23T14:04:22Z",
+  "generatedAt": "2026-12-24T13:57:26Z",
   "themes": [
+    {
+      "id": "tiggo9_sonic",
+      "name": "声浪 SONIC",
+      "author": "山水有相逢",
+      "file": "tiggo9_sonic_v3.kat-theme.zip",
+      "size": 32886889,
+      "sha256": "e2a8de1bd4f7b65d83159a9766612e51abd8c47d4b1dbff03dc824ed84073dcd",
+      "preview": "previews/tiggo9_sonic.png",
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.159/tiggo9_sonic_v3.kat-theme.zip"
+    },
     {
       "id": "tiggo9_vesper_film_large",
       "name": "绯金时计·影·满幅",
