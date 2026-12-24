@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "builtin-online",
-  "generatedAt": "2026-12-24T04:25:31Z",
+  "generatedAt": "2026-12-24T06:15:22Z",
   "themes": [
     {
       "id": "crimson_rift_orbit",
@@ -12,6 +12,16 @@
       "sha256": "7283da20f9a0ba253a5f7330325c7cbc9dd17792ffadfa9cc450a80799c1cf73",
       "preview": "previews/crimson_rift_orbit.png",
       "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.156/crimson_rift_orbit.kat-theme.zip"
+    },
+    {
+      "id": "m_performance_white",
+      "name": "M Performance · 极白双圆",
+      "author": "KAT 主题试验室（用户委托原创）",
+      "file": "m_performance_white.kat-theme.zip",
+      "size": 413838,
+      "sha256": "340e4dc58c16cd4ed4cfef606b73988545baced61a0fb852f663edcd4385fee8",
+      "preview": "previews/m_performance_white.png",
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.158/m_performance_white.kat-theme.zip"
     },
     {
       "id": "wandering_earth_fui",

@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 5156,
-  "versionName": "0.5.156",
-  "file": "HikariCluster-0.5.156-generic.apk",
+  "versionCode": 5158,
+  "versionName": "0.5.158",
+  "file": "HikariCluster-0.5.158-generic.apk",
   "size": 26298000,
-  "sha256": "63524737579c9c0b380648075fe582c62c65a466d2ee705bd42ea97b90f4ef78",
-  "tag": "v0.5.156",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.156/HikariCluster-0.5.156-generic.apk",
-  "notes": "0.5.156 下载主题恢复第二段自检\n\n• 修复0.5.155文件主题播完550C直接回实时界面、没有第二段扫针的问题。\n• 现在下载的流浪地球与EVA一致：完整播完 delivery.demo 的MP4后约600ms回到实时主题，再播放2.6秒车速/转速仪表顶满→短暂停留→回落，结束后回到实时数值。\n• 第二段只驱动仪表指针/弧线；实时数字读数不被篡改，无数据仍显示0。\n• 保持0.5.155全部改动：在线/导入主题可播自检、只认role=background动态背景、所有主题缺失数值显示0。",
-  "publishedAt": "2026-12-23T16:39:14Z"
+  "sha256": "969738d58f2e762da31c29823a2568bc1668065d11e806bb0ce822d2480f841b",
+  "tag": "v0.5.158",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.158/HikariCluster-0.5.158-generic.apk",
+  "notes": "0.5.158 四轮胎压/胎温 · 在线主题「M Performance · 极白双圆」\n\n• 文件主题新增四轮胎压/胎温实时字段：tire_fl_kpa、tire_fr_kpa、tire_rl_kpa、tire_rr_kpa、tire_fl_temp、tire_fr_temp、tire_rl_temp、tire_rr_temp，单位为 kPa / °C。\n• 数据与内置胎压主题同源，读取云端 TPMS 缓存；读不到或为 null 时按既有规范显示 0，不伪造读数。\n• 在线主题新增「M Performance · 极白双圆」：透视校正、对称等大双圆表红色指针，正视图四轮小车分别引出四轮胎压与胎温读数。该主题需要 0.5.158 及以上版本。\n• 同步 0.5.157 的 OBD 蓝牙改进：补充 Android 12+ 蓝牙权限与部分唤醒锁；蓝牙关闭时主动尝试开启；优化经典蓝牙扫描与 SPP/BLE 17 字节分片写入、过滤读流 NUL 字节。",
+  "publishedAt": "2026-12-24T06:15:23Z"
 }
