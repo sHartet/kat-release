@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 5159,
-  "versionName": "0.5.159",
-  "file": "HikariCluster-0.5.159-generic.apk",
+  "versionCode": 5160,
+  "versionName": "0.5.160",
+  "file": "HikariCluster-0.5.160-generic.apk",
   "size": 26302096,
-  "sha256": "fb7d28699862481ac280e52539c01c2ae263968c0db5cba9a3a2d31d4aac2bf1",
-  "tag": "v0.5.159",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.159/HikariCluster-0.5.159-generic.apk",
-  "notes": "0.5.159 文件主题媒体增强 · 用户自制主题「声浪 SONIC」上线\n\n• 文件主题支持多条干净动态视频层（最多4层，按 poster 配对 image.src），背景呼吸动画与左侧角色视频可同时播放。\n• 新增实时专辑封面：image.field=music_cover，可用于右侧封面与表盘内圆形封面，缺图时回退静态素材。\n• 新增封面两色取色：明亮鲜艳像素加权提取主色/次色，连续渐变驱动背景与表盘；灰度封面生成银灰调色板，不再误用蓝橙默认色。\n• 新增 image.mask alpha 蒙版：静态图/视频帧均可羽化融合。\n• 歌词支持上一行/下一行等上下文，超宽自动缩字；新增播放位置/总时长 m:ss。\n• 在线「用户自制主题」新增：声浪 SONIC（作者：山水有相逢）——彩色封面双色渐变、真实专辑封面、多行歌词、两路动态视频、FUEL/COOLANT 玻璃卡。该主题需要 0.5.159 及以上版本。",
-  "publishedAt": "2026-12-24T14:02:39Z"
+  "sha256": "5f3621a748746a66cca345ae1cd9e51228697bf4fd76547ed09b3b743d1fb965",
+  "tag": "v0.5.160",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.160/HikariCluster-0.5.160-generic.apk",
+  "notes": "0.5.160 在线主题卡片显示作者 · 霜龙循环动画上线\n\n• 软件：用户自制主题的在线列表，现在在主题名称下方同时显示作者（读取在线 index.json 的 author）；名称/作者过长自动省略，空作者不占行。本地列表与主题内容不变。\n• 在线用户自制主题新增：ARRIZO 8 霜龙（循环播放版），作者 Sɪʟᴇɴᴛ。真实 29 帧霜龙主循环作为动态背景持续播放，蓝白冰霜仪表 UI 实时叠加；需 KAT 0.5.160 及以上。\n• 作者信息更新：「绯金时计·影·满幅」作者更正为 山水有相逢；「声浪 SONIC」作者为 山水有相逢。\n• 用户自制在线列表现有三款：声浪 SONIC、ARRIZO 8 霜龙、绯金时计·影·满幅。",
+  "publishedAt": "2026-12-24T14:31:16Z"
 }
