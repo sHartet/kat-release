@@ -1,0 +1,16 @@
+{
+  "schema": "kat-theme-redemption/1",
+  "category": "custom-private",
+  "generatedAt": "2026-12-26T11:35:37Z",
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "cipher": "AES-256-GCM",
+  "entries": [
+    {
+      "slot": "r-c688bf9635dc",
+      "iterations": 210000,
+      "salt": "sFP7wP72/jPkOgN+sOToNg==",
+      "nonce": "dq2/KeAKdCTSwIzL",
+      "data": "m5Byz90snuFA0+6Af/XFmOZDJixDZaffo9XBdyOX0CZmXdCA6PskbsAs6isnU9xtVOIOZolM3NQEp+/ZkuIlfq212Y2ob2jvY2V2YRB9fi2N9NF83PhHfoAzHibDkIgPzPUcjdvuRzeafbVQpN5JWQYwwnpyao8nfxsameNpFU+3av3PTlq6yka3eSeRbmgU11c0Vi+Pw8s0uIzFKZAcNavOnr4GB/M7s6r7BeM4pNimfzY27UopZjQMjhl1ZlURka8a+WooXxAmTYYRjBWHINoPAXs8jXg4b/+m+TpJ4YtV10RlhhedBhenkx8+qRGtTqLKukR2B5Rzts+ZOgxfjop4LlCrZTqmFMcBdS+ntbec6KuQ9dlMMgsodobExWTdqayg/Pe6DAzwwSLH7mjuoVpFzwZc0QJa9HLs3T9Atp6e28wXqZNCX3xZQw9TFvc9jP1QWhatHd/34zuMtUBFo5IWxaO7CQ/LRVmi+DIToc/+oqF4rqmeqcH7UTELxKZNi3O+HTWdqh/fUezs"
+    }
+  ]
+}
