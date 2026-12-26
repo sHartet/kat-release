@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 5162,
-  "versionName": "0.5.162",
-  "file": "HikariCluster-0.5.162-generic.apk",
-  "size": 26302096,
-  "sha256": "33fc9931363f16a0b693fb2f79372245bfafd54e93e1418a92df23ed33eb1ae4",
-  "tag": "v0.5.162",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.162/HikariCluster-0.5.162-generic.apk",
-  "notes": "0.5.162 泊车熄火省电：只保留点火检测\n\n• 确认发动机熄火后，KAT 除点火检测外全部业务停止：主线程只保留每秒一次点火检查，停止仪表刷新、诊断、投屏状态机、云胎压/车况刷新。\n• VDBus 待机仅读取 ENGINE、POWER_MODE、VOLT 三个点火判断信号，不再轮询全部车辆数据。\n• 停掉 MCU/CAN 连接线程、解除 VHAL 50Hz 车速回调、释放 CarLanSwitch 绑定。\n• 通知监听音乐轮询线程零定时等待；酷我歌词线程退出并解绑服务；免唤醒切歌 logcat 线程和子进程停止；熄火期间通知/无障碍事件不处理。\n• 若启用 ELM327，熄火自动停止蓝牙/WiFi 链路并释放 PARTIAL_WAKE_LOCK。\n• 重新点火自动恢复全部功能：音乐/封面歌词、车辆数据、投屏、云刷新及可选 ELM327。建议所有 0.5.160 及更早版本升级。",
-  "publishedAt": "2026-12-25T04:01:00Z"
+  "versionCode": 5172,
+  "versionName": "0.5.172",
+  "file": "HikariCluster-0.5.172-generic.apk",
+  "size": 26322576,
+  "sha256": "5b40b54362e36b6fcc1184a21de83c63612576e1db57afa6fcc03ef4e7805739",
+  "tag": "v0.5.172",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.172/HikariCluster-0.5.172-generic.apk",
+  "notes": "0.5.172 文件主题动态块与 60fps 指针平滑 · 声浪/噜噜/圣诞主题同步上线\n\n• 文件主题支持「动态块」开关：主题声明可选模块后，在主题卡片「编辑」页可开关（本次圣诞 v7.4 顶部 ARRIZO 8 字标可开关、默认关）。\n• 文件主题支持 60fps 指针平滑（theme.json fps=60 与 needle.smooth 时间插值），指针转动更连续顺滑。\n• 文件主题支持指针与大速度数字一起顶满回落的原生自检曲线动画（selfCheckDigits）。\n• 在线主题版本号与更新提示、私密兑换码解锁、媒体封面取色/多动态层/遮罩等既有功能包含在内。\n• 用户自制在线主题同步：声浪 SONIC 更新至 v6（作者：山水有相逢）；新增噜噜噜妹·奶油晴天 v1.2（作者：山水有相逢）、ARRIZO 8 圣诞·实时流光版 v7.4.0（作者：Sɪʟᴇɴᴛ）。这三款主题均建议使用本版 KAT 0.5.172 及以上运行，请先更新软件再下载。\n• 含 0.5.162 点火后恢复与熄火省电逻辑。",
+  "publishedAt": "2026-12-26T11:04:09Z"
 }
