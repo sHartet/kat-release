@@ -1,37 +1,43 @@
 {
   "schema": "kat-theme-index/1",
   "category": "builtin-online",
-  "generatedAt": "2026-12-24T06:15:22Z",
+  "generatedAt": "2026-12-27T03:32:48Z",
   "themes": [
     {
       "id": "crimson_rift_orbit",
       "name": "红瞳裂隙·星轨中置",
-      "author": "EasyDash 主题原作者 · KAT 本地移植",
+      "author": "李青山",
+      "version": "1.0.1",
+      "versionCode": 1000001,
       "file": "crimson_rift_orbit.kat-theme.zip",
-      "size": 600103,
-      "sha256": "7283da20f9a0ba253a5f7330325c7cbc9dd17792ffadfa9cc450a80799c1cf73",
+      "size": 600064,
+      "sha256": "3199ebaea70444f2cf63196cd6231f81ee86fe072b834e8389c07ee0d3771508",
       "preview": "previews/crimson_rift_orbit.png",
-      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.156/crimson_rift_orbit.kat-theme.zip"
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/crimson_rift_orbit.kat-theme.zip"
     },
     {
       "id": "m_performance_white",
       "name": "M Performance · 极白双圆",
-      "author": "KAT 主题试验室（用户委托原创）",
+      "author": "李青山",
+      "version": "1.0.1",
+      "versionCode": 1000001,
       "file": "m_performance_white.kat-theme.zip",
-      "size": 413838,
-      "sha256": "340e4dc58c16cd4ed4cfef606b73988545baced61a0fb852f663edcd4385fee8",
+      "size": 413759,
+      "sha256": "1a10da425cb215b1d918e77ee14dc53ef17ad3bb78009907dc09e6bdaa7be671",
       "preview": "previews/m_performance_white.png",
-      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.158/m_performance_white.kat-theme.zip"
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/m_performance_white.kat-theme.zip"
     },
     {
       "id": "wandering_earth_fui",
       "name": "流浪地球·行星发动机监控",
-      "author": "KAT 主题试验室（用户委托原创）",
+      "author": "李青山",
+      "version": "1.0.1",
+      "versionCode": 1000001,
       "file": "wandering_earth_fui_v3.kat-theme.zip",
-      "size": 4007230,
-      "sha256": "1dd61289b81e162a571be58d2019f4b639b2f841701c29580024f1d7dd1a2b3f",
+      "size": 4007169,
+      "sha256": "d296e8014a4ee3a7f3a0e989916299f5add9412977607793a145c740b3abde80",
       "preview": "previews/wandering_earth_fui.png",
-      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.155/wandering_earth_fui_v3.kat-theme.zip"
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/wandering_earth_fui_v3.kat-theme.zip"
     }
   ]
 }
