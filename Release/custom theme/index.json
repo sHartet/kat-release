@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "custom-online",
-  "generatedAt": "2026-12-27T03:19:50Z",
+  "generatedAt": "2026-12-27T03:25:27Z",
   "themes": [
     {
       "id": "arrizo8_christmas",
@@ -26,6 +26,30 @@
       "sha256": "47d5474140597286d5b00ae9679d47357d1308c926ffaddd875d5a0db48e7377",
       "preview": "previews/arrizo8_frost.png",
       "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/arrizo8_frost_loop.kat-theme.zip"
+    },
+    {
+      "id": "arrizo8_neon",
+      "name": "ARRIZO 8 霓虹",
+      "author": "Sɪʟᴇɴᴛ",
+      "version": "1.0.0",
+      "versionCode": 1000000,
+      "file": "arrizo8_neon.kat-theme.zip",
+      "size": 6564687,
+      "sha256": "040ea070afb8f07cac8e93bac444f0e56b42ae3630ed404f9fdb3535407f6ed4",
+      "preview": "previews/arrizo8_neon.png",
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/arrizo8_neon.kat-theme.zip"
+    },
+    {
+      "id": "tiggo9_lingyang",
+      "name": "瑞虎纳福 · 灵羊跃春",
+      "author": "山水有相逢",
+      "version": "1.0.0",
+      "versionCode": 1000000,
+      "file": "tiggo9_lingyang.kat-theme.zip",
+      "size": 4424951,
+      "sha256": "55e5e9033e6ecfa296876a427e3f25be667bf13195f4c36ba2b77393d2277412",
+      "preview": "previews/tiggo9_lingyang.png",
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/tiggo9_lingyang.kat-theme.zip"
     },
     {
       "id": "tiggo9_lulu_sunny",

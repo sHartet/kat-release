@@ -18,5 +18,13 @@
   "tiggo9_vesper_film_large": {
     "version": "1.0.1",
     "versionCode": 1000001
+  },
+  "tiggo9_lingyang": {
+    "version": "1.0.0",
+    "versionCode": 1000000
+  },
+  "arrizo8_neon": {
+    "version": "1.0.0",
+    "versionCode": 1000000
   }
 }
