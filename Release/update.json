@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 5174,
-  "versionName": "0.5.174",
-  "file": "HikariCluster-0.5.174-generic.apk",
-  "size": 26330768,
-  "sha256": "AD52A6E00F3AA8588EF9E648EF1F3648878AEBEC084F7DAB55DDB189D050D9C5",
-  "tag": "v0.5.174",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.174/HikariCluster-0.5.174-generic.apk",
-  "notes": "KAT 0.5.174：自检视频卡顿修复 / 切主题自检时序 / 数字不动与60Hz统一\n\n• 第二段自检统一：所有主题只让指针、进度条、灯条等指示元素顶满再回落；所有数字文字保持真实读数不动（主题里的 selfCheckDigits 不再生效）。\n• 修 Gundam 内置 / 满屏高达等的数字跟着扫；ON AIR 的 FUEL/TEMP 两条 LED VU 条接入自检曲线（数字仍显示真实值）。\n• 自检视频卡顿：VideoFrames 的 YUV→ARGB 改成整块 byte[] 拷贝，转换 26–29ms/帧 → 8–12ms/帧；恢复 vsync 刷新并加 1:1 位图直画快路。\n• 切主题自检时序：等新主题第一帧完整画出来后才启动第二段计时，不再出现“屏还没显示、动画已经播一半”。\n• 自检帧率：所有主题第二段自检期间统一按 vsync 60Hz 调度（静态/无歌词主题不再掉到5fps）；平时仍按原省电帧率。\n• 压力测试 22 项全部通过（58,357ms）。",
-  "publishedAt": "2026-12-27T11:38:54Z"
+  "versionCode": 5175,
+  "versionName": "0.5.175",
+  "file": "HikariCluster-0.5.175-generic.apk",
+  "size": 26334864,
+  "sha256": "33CBD67A3CA803E7B0B6552A51508E98842FBF7ACA75BB275E6196EE8B98D5DE",
+  "tag": "v0.5.175",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.175/HikariCluster-0.5.175-generic.apk",
+  "notes": "KAT 0.5.175：JSON 自检扫遥测 / 满屏高达主题新版（去胎压·车速·旧版遥测样式）\n\n• JSON 主题自检：arc/bar/needle 在自检期间统一顶满回落（speed/rpm pointer 之外，fuel_pct/coolant_temp/voltage 等指标条也扫）；数字文字仍读真实 readout，不动。\n• 满屏高达右侧 FUEL/COOLANT/VOLTAGE：改回内置 Gundam 同款 32 格斜切分段条；正常青、低油量红、过温红、低电压琥珀。\n• 满屏高达 RPM 40 格条：加斜率，改为同款斜切分段（冷白→金→红）。\n• 配套主题 1.0.1：SYSTEM DATA 去掉胎压，改为 RPM / INTAKE / SPEED 三列并新增车速显示；第一段满屏自检视频按新布局重制。\n• 压力测试：57,624ms，22 项全部通过。",
+  "publishedAt": "2026-12-27T11:57:30Z"
 }
