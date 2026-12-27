@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "custom-online",
-  "generatedAt": "2026-12-26T11:04:08Z",
+  "generatedAt": "2026-12-27T03:19:50Z",
   "themes": [
     {
       "id": "arrizo8_christmas",
@@ -19,49 +19,49 @@
       "id": "arrizo8_frost",
       "name": "ARRIZO 8 霜龙",
       "author": "Sɪʟᴇɴᴛ",
-      "version": "1.0.0",
-      "versionCode": 1000000,
+      "version": "1.0.1",
+      "versionCode": 1000001,
       "file": "arrizo8_frost_loop.kat-theme.zip",
-      "size": 35992303,
-      "sha256": "c20ae9b884bfb31ea95565af051dc50f961ee59bab04bff3e5844cf294b6888f",
+      "size": 27331386,
+      "sha256": "47d5474140597286d5b00ae9679d47357d1308c926ffaddd875d5a0db48e7377",
       "preview": "previews/arrizo8_frost.png",
-      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.160/arrizo8_frost_loop.kat-theme.zip"
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/arrizo8_frost_loop.kat-theme.zip"
     },
     {
       "id": "tiggo9_lulu_sunny",
       "name": "噜噜噜妹·奶油晴天",
       "author": "山水有相逢",
-      "version": "1.2.0",
-      "versionCode": 1002000,
+      "version": "1.2.1",
+      "versionCode": 1002001,
       "file": "tiggo9_lulu_sunny_v1.2.kat-theme.zip",
-      "size": 11576577,
-      "sha256": "1e4eea0db667e91eca41cb67031fa5cae7b8adf3006cb5847e0604f537ab0050",
+      "size": 11576734,
+      "sha256": "3d12850ecdee12192cd66f1f2bac4a8470d216ebcadda19f6e65e5f700454305",
       "preview": "previews/tiggo9_lulu_sunny.png",
-      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.172/tiggo9_lulu_sunny_v1.2.kat-theme.zip"
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/tiggo9_lulu_sunny_v1.2.kat-theme.zip"
     },
     {
       "id": "tiggo9_sonic",
       "name": "声浪 SONIC",
       "author": "山水有相逢",
-      "version": "6.0.0",
-      "versionCode": 6000000,
+      "version": "6.0.1",
+      "versionCode": 6000001,
       "file": "tiggo9_sonic_v6.kat-theme.zip",
-      "size": 42407571,
-      "sha256": "ab76899b369a4a46e4cea78e9ce97720d5eaf05235cbe5c490d5740b2034986e",
+      "size": 39405664,
+      "sha256": "81b89304493b83ea244c114242e2eafb4496fddd908213576573c9c8be9721f2",
       "preview": "previews/tiggo9_sonic.png",
-      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.172/tiggo9_sonic_v6.kat-theme.zip"
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/tiggo9_sonic_v6.kat-theme.zip"
     },
     {
       "id": "tiggo9_vesper_film_large",
       "name": "绯金时计·影·满幅",
       "author": "山水有相逢",
-      "version": "1.0.0",
-      "versionCode": 1000000,
+      "version": "1.0.1",
+      "versionCode": 1000001,
       "file": "tiggo9_vesper_film_large_v2.kat-theme.zip",
-      "size": 37179411,
-      "sha256": "b9dd1c0b9e19cf325b27d7f3d2b6ea81325ed39df804ea9fbacfecc8b3aface9",
+      "size": 22959908,
+      "sha256": "1ba530674ef18ae3c33e1efaf2dc5ad56f71d79ecfa122c4a6edfc5c87d43135",
       "preview": "previews/tiggo9_vesper_film_large.png",
-      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.160/tiggo9_vesper_film_large_v2.kat-theme.zip"
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/tiggo9_vesper_film_large_v2.kat-theme.zip"
     }
   ]
 }
