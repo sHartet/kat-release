@@ -14,5 +14,9 @@
   "gundam_fullscreen": {
     "version": "1.0.1",
     "versionCode": 1000001
+  },
+  "wandering_earth_550w": {
+    "version": "1.0.0",
+    "versionCode": 1000000
   }
 }

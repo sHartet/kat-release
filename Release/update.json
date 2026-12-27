@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 5175,
-  "versionName": "0.5.175",
-  "file": "HikariCluster-0.5.175-generic.apk",
+  "versionCode": 5178,
+  "versionName": "0.5.178",
+  "file": "HikariCluster-0.5.178-generic.apk",
   "size": 26334864,
-  "sha256": "33CBD67A3CA803E7B0B6552A51508E98842FBF7ACA75BB275E6196EE8B98D5DE",
-  "tag": "v0.5.175",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.175/HikariCluster-0.5.175-generic.apk",
-  "notes": "KAT 0.5.175：JSON 自检扫遥测 / 满屏高达主题新版（去胎压·车速·旧版遥测样式）\n\n• JSON 主题自检：arc/bar/needle 在自检期间统一顶满回落（speed/rpm pointer 之外，fuel_pct/coolant_temp/voltage 等指标条也扫）；数字文字仍读真实 readout，不动。\n• 满屏高达右侧 FUEL/COOLANT/VOLTAGE：改回内置 Gundam 同款 32 格斜切分段条；正常青、低油量红、过温红、低电压琥珀。\n• 满屏高达 RPM 40 格条：加斜率，改为同款斜切分段（冷白→金→红）。\n• 配套主题 1.0.1：SYSTEM DATA 去掉胎压，改为 RPM / INTAKE / SPEED 三列并新增车速显示；第一段满屏自检视频按新布局重制。\n• 压力测试：57,624ms，22 项全部通过。",
-  "publishedAt": "2026-12-27T11:57:30Z"
+  "sha256": "f480988195de8fca58af89f8bddc72b6f752531b726ade5563a29b08ce00389f",
+  "tag": "v0.5.178",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.178/HikariCluster-0.5.178-generic.apk",
+  "notes": "KAT 0.5.178：主题页滑动优化 + 550W / MOSS 满屏主题 + 地球轨道动态条\n\n• 主题页预览静态化：下载包主题列表直接显示安装包 preview.png（不再为它们创建 renderer）；内置主题与自定义主题预览用固定时间戳，重试预算结束后冻结为静态图，滚动不再反复重画。\n• 自定义主题预览：120 帧实时动画 → 12×80ms 固定帧重试后冻结；编辑/拖动滑块时解除冻结即时显示新样式，应用后列表预览刷新。\n• 新增 550W 专属「地球轨道条」（JsonThemeRenderer，仅 wandering_earth_550w）：四条 LIFE SUPPORT 遥测条换成低透明度多条微波动底图 + 散华光点 + 装满行星发动机的缓慢自转小地球进度头；地球沿水平中线直走，110px 三层青白拖尾 + 8 颗暖色余烬 + 暖光晕。其他主题零影响；旧版 App 回退普通条。\n• 新增内置在线主题《流浪地球·550W MOSS》v1.0.0（满屏 1920×720）：MOSS 红眼虹膜 + speed/rpm 双环；左右 LIFE SUPPORT / MISSION TELEMETRY；4 轮端压力圆弧 + 4 轮端温度；12 段音乐波形 + 当前/总时长；7.0s 首段自检（550W 字标 → 正在覆写系统… → 行星发动机/领航员空间站/流浪地球计划覆写代码日志 → 覆写完成 → 虹膜展开 → 原红圈内 100% 代码绘制 MOSS 线稿眼睛，仅自检显示、表盘不显示眼睛）。\n• StressActivity：57,977ms，22 项全部通过。",
+  "publishedAt": "2026-12-27T15:57:19Z"
 }
