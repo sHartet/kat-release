@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 5173,
-  "versionName": "0.5.173",
-  "file": "HikariCluster-0.5.173-generic.apk",
+  "versionCode": 5174,
+  "versionName": "0.5.174",
+  "file": "HikariCluster-0.5.174-generic.apk",
   "size": 26330768,
-  "sha256": "4a68f9465866968ac110e0e60c0b9f4bbe429e1c1e9679c785eefa238226715c",
-  "tag": "v0.5.173",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.173/HikariCluster-0.5.173-generic.apk",
-  "notes": "KAT 0.5.173：主题页合并 / 设置页重组 / 数据规范统一\n\n• 主题页合并：原「用户自制主题」并入「主题」；本地 = 原生内置 + 已安装官方在线包 + 已安装用户自制包，在线 = 内置在线 + 用户自制在线，一起显示；「兑换码…」「导入测试主题…」移到主题页顶部同一行靠右。\n• 本地与在线主题统一显示作者和版本号。\n• 自定义数据、歌词、文字样式、文字颜色移入「自定义主题」页（空态也可进入）。\n• 设置页：升级移到「日志 / 扫码导出」上方；调试页的车速来源、转速来源、歌词时间偏移移入设置页，按钮尺寸统一；移除「QNX 联动隐藏（实验）」区块。\n• 数据规范：挡位读到立即更新、读不到保持上一次有效挡位；歌曲信息读不到时不显示（不再显示 0 占位）。\n• 主页「停止」改为一次「停止投屏」+ 退出飞屏，恢复原厂仪表。\n• 主题编辑页：在线下载/导入的 JSON 包主题只显示该主题实际可用的控件（动态块开关），不再出现无效控件；原生内置主题编辑器保持原样。\n• 自检规范按此前确认执行：此前已移除第一段用户主题自检不补回。",
-  "publishedAt": "2026-12-27T10:09:15Z"
+  "sha256": "AD52A6E00F3AA8588EF9E648EF1F3648878AEBEC084F7DAB55DDB189D050D9C5",
+  "tag": "v0.5.174",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.174/HikariCluster-0.5.174-generic.apk",
+  "notes": "KAT 0.5.174：自检视频卡顿修复 / 切主题自检时序 / 数字不动与60Hz统一\n\n• 第二段自检统一：所有主题只让指针、进度条、灯条等指示元素顶满再回落；所有数字文字保持真实读数不动（主题里的 selfCheckDigits 不再生效）。\n• 修 Gundam 内置 / 满屏高达等的数字跟着扫；ON AIR 的 FUEL/TEMP 两条 LED VU 条接入自检曲线（数字仍显示真实值）。\n• 自检视频卡顿：VideoFrames 的 YUV→ARGB 改成整块 byte[] 拷贝，转换 26–29ms/帧 → 8–12ms/帧；恢复 vsync 刷新并加 1:1 位图直画快路。\n• 切主题自检时序：等新主题第一帧完整画出来后才启动第二段计时，不再出现“屏还没显示、动画已经播一半”。\n• 自检帧率：所有主题第二段自检期间统一按 vsync 60Hz 调度（静态/无歌词主题不再掉到5fps）；平时仍按原省电帧率。\n• 压力测试 22 项全部通过（58,357ms）。",
+  "publishedAt": "2026-12-27T11:38:54Z"
 }
