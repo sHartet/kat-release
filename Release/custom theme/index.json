@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "custom-online",
-  "generatedAt": "2026-12-27T03:25:27Z",
+  "generatedAt": "2026-12-28T06:37:25Z",
   "themes": [
     {
       "id": "arrizo8_christmas",
@@ -38,6 +38,30 @@
       "sha256": "040ea070afb8f07cac8e93bac444f0e56b42ae3630ed404f9fdb3535407f6ed4",
       "preview": "previews/arrizo8_neon.png",
       "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/arrizo8_neon.kat-theme.zip"
+    },
+    {
+      "id": "mg_silver_dual",
+      "name": "MG · 银白双环",
+      "author": "眼泪要钱",
+      "version": "1.0.3",
+      "versionCode": 1000003,
+      "file": "mg_silver_dual.kat-theme.zip",
+      "size": 1474410,
+      "sha256": "06f3e88945ff8255b61e0c40d481e0deb1381970869c9be181edaf1982a2639c",
+      "preview": "previews/mg_silver_dual.png",
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/mg_silver_dual.kat-theme.zip"
+    },
+    {
+      "id": "tiggo9_chiyan",
+      "name": "瑞虎9 · 赤焰声轨",
+      "author": "山水有相逢",
+      "version": "1.0.1",
+      "versionCode": 1000001,
+      "file": "tiggo9_chiyan.kat-theme.zip",
+      "size": 13165584,
+      "sha256": "832be7e37888b3f11d30c3eff09e077fd92d215d8101289b280057157090f758",
+      "preview": "previews/tiggo9_chiyan.png",
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/tiggo9_chiyan.kat-theme.zip"
     },
     {
       "id": "tiggo9_lingyang",
