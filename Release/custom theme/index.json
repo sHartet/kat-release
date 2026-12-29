@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "custom-online",
-  "generatedAt": "2026-12-29T11:19:35Z",
+  "generatedAt": "2026-12-29T11:33:51Z",
   "themes": [
     {
       "id": "arrizo8_christmas",
@@ -62,6 +62,18 @@
       "sha256": "06f3e88945ff8255b61e0c40d481e0deb1381970869c9be181edaf1982a2639c",
       "preview": "previews/mg_silver_dual.png",
       "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/mg_silver_dual.kat-theme.zip"
+    },
+    {
+      "id": "mg_silver_teal",
+      "name": "MG · 银白双环 · 青眸",
+      "author": "眼泪要钱",
+      "version": "1.0.0",
+      "versionCode": 1000000,
+      "file": "mg_silver_teal.kat-theme.zip",
+      "size": 2841808,
+      "sha256": "72c0ea76b89014f392b706237664f51a16a55339ec7579cf3755713e7e4d0740",
+      "preview": "previews/mg_silver_teal.png",
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/mg_silver_teal.kat-theme.zip"
     },
     {
       "id": "tiggo9_chiyan",

@@ -42,5 +42,9 @@
   "yangcun_xinghe": {
     "version": "1.0.0",
     "versionCode": 1000000
+  },
+  "mg_silver_teal": {
+    "version": "1.0.0",
+    "versionCode": 1000000
   }
 }
