@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "custom-online",
-  "generatedAt": "2026-12-29T11:33:51Z",
+  "generatedAt": "2026-12-29T12:33:44Z",
   "themes": [
     {
       "id": "arrizo8_christmas",
@@ -79,13 +79,13 @@
       "id": "tiggo9_chiyan",
       "name": "瑞虎9 · 赤焰声轨",
       "author": "山水有相逢",
-      "version": "1.0.1",
-      "versionCode": 1000001,
-      "file": "tiggo9_chiyan.kat-theme.zip",
-      "size": 13165584,
-      "sha256": "832be7e37888b3f11d30c3eff09e077fd92d215d8101289b280057157090f758",
+      "version": "1.0.2",
+      "versionCode": 1000002,
+      "file": "tiggo9_chiyan_v1.0.2.kat-theme.zip",
+      "size": 12960816,
+      "sha256": "d2afacdd998526ed06889f94d79f9e6235184005130a6527c7ad1a6d3c8cc74a",
       "preview": "previews/tiggo9_chiyan.png",
-      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/tiggo9_chiyan.kat-theme.zip"
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-chiyan-20261229/tiggo9_chiyan_v1.0.2.kat-theme.zip"
     },
     {
       "id": "tiggo9_lingyang",
