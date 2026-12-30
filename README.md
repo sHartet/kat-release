@@ -48,3 +48,11 @@ python tools/kat_release_tool.py all
 
 KAT 的「设置 → 升级 → 检查更新」读取 `Release/update.json`，下载并校验后交现有系统安装确认。
 主题页分为「本地 / 在线」：在线读取上表的 `index.json`，下载并校验后加入本机本地列表。
+
+## GitHub 镜像下载源（0.5.188+）
+
+- 公开镜像仓库：<https://github.com/sHartet/kat-release>，`master` 分支的清单与预览和本 Gitee 仓库一致；大文件放在同名 GitHub Release tag 的附件里。
+- KAT 客户端「设置 → 升级」内可切下载源：**Gitee（默认）/ GitHub**。该选择同时作用于软件更新、内置在线主题、用户自制在线主题和兑换入口。
+- 客户端在 GitHub 源下用 GitHub Contents API 读取清单/预览（raw.githubusercontent.com 在部分网络不可达），并把索引里的 Gitee Releases 链接映射为 GitHub 同名 Release 下载链接。
+- 发布新软件/主题时，除 Gitee 外还需把同一提交 push 到 GitHub `master`，并把对应 APK/主题附件上传到 GitHub 同名 tag 的 Release。
+

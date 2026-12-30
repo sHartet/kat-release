@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 5187,
-  "versionName": "0.5.187",
-  "file": "HikariCluster-0.5.187-generic.apk",
+  "versionCode": 5188,
+  "versionName": "0.5.188",
+  "file": "HikariCluster-0.5.188-generic.apk",
   "size": 26326672,
-  "sha256": "ae4cc797a55c38516ab42932d2d3ed326a9a2ec3ea98c7c5d744e8e4bea1b94b",
-  "tag": "v0.5.187",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.187/HikariCluster-0.5.187-generic.apk",
-  "notes": "KAT 0.5.187：修复歌词乱跳（歌词窗口当前行 + 多时间标签）\n\n• 修复歌词乱跳：歌词窗口的当前行改为使用 lrcRowsAround 实际返回的窗口下标，不再硬编码为下标 1。解决曲库 LRC 开头有空时间戳行、间奏空时间戳行时，当前句错显为下一句或跳句的问题；当前落在空时间戳时保留上一句，不提前显示下一句。\n• 恢复一行多时间标签解析（例如 [00:10][01:20]副歌）：同一文本会登记到所有标签时间，不再把后续时间戳当歌词正文，也不再漏掉重复副歌。\n• 只改歌词解析与选行；保留 0.5.186 回退后的歌曲信息/媒体读取行为，以及 0.5.186 的其它全部改动。\n• 赤焰声轨（tiggo9_chiyan）等使用 music_lyric 的 JSON 主题与内置歌词滚动渲染均受益。",
-  "publishedAt": "2026-12-29T13:12:13Z"
+  "sha256": "1b22114456bf38cb00250d4ed081b3140818c886710269eccbf6396a97d9d346",
+  "tag": "v0.5.188",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.188/HikariCluster-0.5.188-generic.apk",
+  "notes": "KAT 0.5.188：软件/主题新增 GitHub 下载源（设置里可选，默认 Gitee）\n\n• 设置 → 升级卡片内新增下载源：Gitee（默认） / GitHub。同一个选择同时用于软件更新与在线主题（内置在线、用户自制在线、兑换）。\n• GitHub 镜像仓 https://github.com/sHartet/kat-release 与 Gitee 的清单/预览保持一致；GitHub 源时，APK 和主题 ZIP 从 GitHub Releases 下载。\n• 切换即时生效并保存，默认 Gitee 不变；同时清掉旧的 online_base_url 调试覆盖，避免切换后仍走旧源。\n• 本次只改在线下载源设置与请求地址映射；其它车辆数据、主题渲染与既有功能不变。",
+  "publishedAt": "2026-12-30T08:41:40Z"
 }
