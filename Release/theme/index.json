@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "builtin-online",
-  "generatedAt": "2026-12-27T15:57:19Z",
+  "generatedAt": "2026-12-30T19:30:00Z",
   "themes": [
     {
       "id": "crimson_rift_orbit",
@@ -19,11 +19,11 @@
       "id": "gundam_fullscreen",
       "name": "高达·红异端 满屏版",
       "author": "李青山",
-      "version": "1.0.1",
-      "versionCode": 1000001,
+      "version": "1.0.2",
+      "versionCode": 1000002,
       "file": "gundam_fullscreen.kat-theme.zip",
-      "size": 3973330,
-      "sha256": "abcd2fb8da7dc9f5641d39a0cd3d46f4a2c2c8a0c76fbc22477ea3a2017ef33e",
+      "size": 3981422,
+      "sha256": "e073aad8bcd8ee5ebf59896e8aa4262193939b3dfe329e43fcae4584df65aab0",
       "preview": "previews/gundam_fullscreen.png",
       "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/gundam_fullscreen.kat-theme.zip"
     },
