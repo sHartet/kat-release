@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 5188,
-  "versionName": "0.5.188",
-  "file": "HikariCluster-0.5.188-generic.apk",
-  "size": 26326672,
-  "sha256": "1b22114456bf38cb00250d4ed081b3140818c886710269eccbf6396a97d9d346",
-  "tag": "v0.5.188",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.188/HikariCluster-0.5.188-generic.apk",
-  "notes": "KAT 0.5.188：软件/主题新增 GitHub 下载源（设置里可选，默认 Gitee）\n\n• 设置 → 升级卡片内新增下载源：Gitee（默认） / GitHub。同一个选择同时用于软件更新与在线主题（内置在线、用户自制在线、兑换）。\n• GitHub 镜像仓 https://github.com/sHartet/kat-release 与 Gitee 的清单/预览保持一致；GitHub 源时，APK 和主题 ZIP 从 GitHub Releases 下载。\n• 切换即时生效并保存，默认 Gitee 不变；同时清掉旧的 online_base_url 调试覆盖，避免切换后仍走旧源。\n• 本次只改在线下载源设置与请求地址映射；其它车辆数据、主题渲染与既有功能不变。",
-  "publishedAt": "2026-12-30T08:41:40Z"
+  "versionCode": 5189,
+  "versionName": "0.5.189",
+  "file": "HikariCluster-0.5.189-generic.apk",
+  "size": 26330768,
+  "sha256": "61e6c6f14365d2cf54f74638b7a77d97df6c21e3abe9060162564f16987b0486",
+  "tag": "v0.5.189",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.5.189/HikariCluster-0.5.189-generic.apk",
+  "notes": "KAT 0.5.189：补齐水温/踏板数据，自动飞屏稳定性修复\n\n数据接入\n• 新增主题字段 accel_pedal_raw（PPS a006[40] 油门踏板原始开度，已见0/1/3/4/8；不是0-100%或节气门）与 brake_pressed（a006[41] 踩制动开关：1=踩下，0=松开；不是制动压力）。\n• ETM Data页打开时新增：etm_coolant_temp（a0ff[14:16]，raw×0.75−48℃，0.75℃分辨率）、etm_battery_voltage（a0ff[16]/10V）、fuel_used_total_ml（a0ff[4:8]累计耗油量ml，仅作诊断，不是平均/瞬时油耗）。\n• ETM水温有效时，通用 coolant_temp 也用它（取整数）；ETM关闭或未打开时自动回退原有 VDBus/ELM 来源，缺失按主题规范显示0。\n• 主题导入白名单补登记 steering_angle、steering_angle_norm、outside_temp、outside_temp_f 以及本次新增字段。\n• 未验证的 a00d 警示灯候选位、AFC/RFCCal/RFCCor油耗候选、IFC无效哨兵仍未接入。\n\n自动飞屏\n• CAR_LAN OPEN 默认在约1.2秒后再补发一次（原只有勾“旧版飞屏兼容”才做）。解决点火初期首次 OPEN 丢失后窗口挂着、原厂仪表还在，却不再重试的问题。\n• 画面中途丢失/重新挂载时，自动重置本轮唤醒与“本行程只发一次 CAR_LAN”标志，后续自动重投会重新唤醒并切显示源，不必再手动强制投屏或勾旧版兼容。\n• 旧版飞屏兼容选项保留，但默认路径已包含其修复，无需勾选。\n\nGitHub下载源\n• GitHub镜像仓库已公开并补齐 v0.5.189 Release、APK与更新清单；设置中的GitHub源可用于软件更新和在线主题。",
+  "publishedAt": "2026-12-30T18:09:40Z"
 }
