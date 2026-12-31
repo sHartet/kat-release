@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 6000,
-  "versionName": "0.6.0",
-  "file": "HikariCluster-0.6.0-generic.apk",
+  "versionCode": 6004,
+  "versionName": "0.6.4",
+  "file": "HikariCluster-0.6.4-generic.apk",
   "size": 26330768,
-  "sha256": "aa6d1a8949a3819a6f8b5859438dc76697f3c5b6e4bb90d791f454e8bc580417",
-  "tag": "v0.6.0",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.6.0/HikariCluster-0.6.0-generic.apk",
-  "notes": "KAT 0.6.0：无编辑项隐藏编辑、界面文案精简、署名白色、全功能自检修复\n\n界面\n• 无可编辑项的文件主题包不再显示“编辑”（仅当 theme.json 至少有一个有效 blocks 动态块时才显示）；原生内置主题保持。\n• 投屏方式 4 个勾选去掉括号说明：官方投屏 / 投屏前唤醒仪表屏 / 语音服务兜底 / 极速飞屏。\n• 其它功能→主题制作 Skill：说明只显示当前版本 v2.3，“二维码获取 Skill”按钮下移并与标题留出间距。\n• 设置下载源按钮 Gitee 去掉“（默认）”；相关状态/提示同步精简。\n• 主页作者署名改为纯白色并保留轻微阴影：作者：Kat  抖音号：149829261。\n\n完整体验中发现并修复\n• 修复 versionCode 推导：旧拼接算法把 0.6.0 算成60（低于0.5.190的5190，无法升级）；现 0.5.190→5190、0.6.0→6000、0.6.x递增。\n• 自定义主题、数据样式、歌词样式删除增加“取消/删除”确认，取消不丢数据。\n• “清空日志”增加“取消/清空”确认，文案明确不可恢复。\n• 回归通过：主题包导入/应用、包动态块开关保存恢复、原生编辑歌词开关保存恢复、壁纸选择/取消、自定义主题创建/删除确认、数据样式复制/确认删除副本、歌词诊断、明暗主题、车速/转速来源切换、在线主题/兑换码/导入、更新检查、扫码导出、日志保存、APK选择/升级页。\n• StressActivity：最终0.6.0包 22项全部通过，总耗时57,861ms（dev3候选 59,829ms 也全过）。\n\n版本：0.6.0 / versionCode 6000 / HikariCluster-0.6.0-generic.apk\nSHA-256：AA6D1A8949A3819A6F8B5859438DC76697F3C5B6E4BB90D791F454E8BC580417",
-  "publishedAt": "2026-12-30T20:11:59Z"
+  "sha256": "eebedf3901c2a92a51f76943b170597fa1ad798a3cccb03b633fad0cee02b18f",
+  "tag": "v0.6.4",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.6.4/HikariCluster-0.6.4-generic.apk",
+  "notes": "KAT 0.6.4：油耗改用原车同源方案、支持安装其它软件、停车怠速修复\n\n油耗（重要）\n• 油耗改用与车机助手 V19.10 相同的原车 VDBus 数据：平均油耗读 ReadOnlyID 37（清零后平均），瞬时油耗字段读 ReadOnlyID 36（最近50km平均，车机助手称“即时油耗”）。\n• 两值按车机助手同一算法解码：16位大端 × 0.1，>=65530 视为无效。\n• 已彻底删除云端 averageFuel、ELM327 速度密度法瞬时油耗、OBD 燃油流量积分及旧 VDBus 24/69/70 读数，不保留任何旧来源兜底；不再需要 ELM327 才能显示油耗。\n\n其它功能 → 安装其它软件\n• “其它功能”页面新增“安装其它软件”入口。\n• 支持“扫码上传 APK 安装”或“从机内存储选择 APK”。\n• 复用 KAT 升级的系统安装流程，支持任意可安装的单APK；仍由车机系统安装器确认，不静默安装、不绕过未知来源限制。\n\n停车怠速黑屏修复\n• 修复部分车辆（如瑞虎）停车怠速时被省电逻辑误判为熄火而黑屏的问题。\n• 发动机状态判断加入实时 PPS 转速/车速证据、低压阈值下调为低于12V，并增加熄火连续确认3秒与启动宽限5秒。\n\n授权状态\n• 设置 → 授权状态新增两项：“可安装软件权限”“免唤醒切歌权限”，共8项实时状态与已授权统计。\n\n版本：0.6.4 / versionCode 6004 / HikariCluster-0.6.4-generic.apk\nSHA-256：EEBEDF3901C2A92A51F76943B170597FA1AD798A3CCCB03B633FAD0CEE02B18F",
+  "publishedAt": "2026-12-31T07:24:21Z"
 }
