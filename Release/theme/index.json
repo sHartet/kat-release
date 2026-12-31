@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "builtin-online",
-  "generatedAt": "2026-12-31T12:48:48Z",
+  "generatedAt": "2026-12-31T12:58:17Z",
   "themes": [
     {
       "id": "crimson_rift_orbit",
@@ -109,7 +109,7 @@
       "size": 23290233,
       "sha256": "46f932a4da0b8d5a503c4d33b6cd89c87e955aef5059a857d15cc0f704a7f205",
       "preview": "previews/sheep_newyear_2027.png",
-      "url": "https://github.com/sHartet/kat-release/releases/download/theme-selfcheck-20261227/sheep_newyear_2027.kat-theme.zip"
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/sheep_newyear_2027.kat-theme.zip"
     }
   ],
   "count": 9
