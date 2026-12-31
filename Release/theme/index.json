@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "builtin-online",
-  "generatedAt": "2026-12-31T06:16:55Z",
+  "generatedAt": "2026-12-31T07:43:44Z",
   "themes": [
     {
       "id": "crimson_rift_orbit",
@@ -86,7 +86,19 @@
       "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/shatter_starblade.kat-theme.zip",
       "size": 830318,
       "sha256": "18de7889cb2426447e6caebd9aa61a0c5498dd9211cf406b97432e6f06c19495"
+    },
+    {
+      "id": "tiggo9_immersive44",
+      "name": "瑞虎9 · 沉浸式仪表",
+      "author": "山水有相逢",
+      "version": "1.0.0",
+      "versionCode": 1000000,
+      "file": "tiggo9_immersive44.kat-theme.zip",
+      "size": 4148505,
+      "sha256": "46ef36dafcf4a894a8f4da7d5ae92d24e1fc807b7237dbbf8d44e03624dc2f07",
+      "preview": "previews/tiggo9_immersive44.png",
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/tiggo9_immersive44.kat-theme.zip"
     }
   ],
-  "count": 7
+  "count": 8
 }
