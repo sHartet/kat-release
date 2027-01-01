@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "builtin-online",
-  "generatedAt": "2027-01-01T03:41:46Z",
+  "generatedAt": "2027-01-01T04:44:21Z",
   "themes": [
     {
       "id": "crimson_rift_orbit",
@@ -91,11 +91,11 @@
       "id": "tiggo9_immersive44",
       "name": "瑞虎9 · 沉浸式仪表",
       "author": "山水有相逢",
-      "version": "1.0.1",
-      "versionCode": 1000001,
+      "version": "1.0.2",
+      "versionCode": 1000002,
       "file": "tiggo9_immersive44.kat-theme.zip",
-      "size": 4122492,
-      "sha256": "781c82eb8279c5a75c89cb1cd33bdeb7476fd8e0c42c0d5817e437f1e15d76bb",
+      "size": 4117937,
+      "sha256": "03c892da62be4120b9af7dee708f7a81ce1e06a82f70cd871e1b2be9df5dd64b",
       "preview": "previews/tiggo9_immersive44.png",
       "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/tiggo9_immersive44.kat-theme.zip"
     },
