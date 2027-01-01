@@ -1,16 +1,16 @@
 {
   "schema": "kat-theme-redemption/1",
   "category": "custom-private",
-  "generatedAt": "2026-12-27T10:37:01Z",
+  "generatedAt": "2027-01-01T03:47:09Z",
   "kdf": "PBKDF2-HMAC-SHA256",
   "cipher": "AES-256-GCM",
   "entries": [
     {
-      "slot": "r-53bc615c9c5c",
+      "slot": "r-d52d741281f8",
       "iterations": 210000,
-      "salt": "vmruzpTp6P1UKn4HBoVKAA==",
-      "nonce": "aYT1KsHoSDDJenPb",
-      "data": "LxwhYlyLfPxaD6OeCTHZz+8ID3H5zFMQDhtuuUmv4nXWh9wgbJeS+9h1CtyHLokiEf5AaZsDTyLiS0NF2jwEX92bcfXXD9yGSox9T2BmnviQJDMb/+jDIoWtuCd32gT0GoOUUUUXIebVEo42QModHAlH3EZZqjGyzGIGdnVqbLs7WmKq1dLBcne1O3UBP5UbaOsfhBD+IP4XhQE+lAZGU0yxRdbByxkgN0IcLQ9FTDsqF45R2kgEZUYV2mfD8oEFmL0Qh7B9W/u0pReQiACXVuDfHswjWAvd3xqx5V5nFI8sYYFsm8VxYV+NNhBGaUCd2Id+gw5hFjpMH4rw6VHAk7VFcXGfe+PGhmieLL/Qj1tpRkUALSLar5VjtxWKMd7f4Y+InMnKtToP6b3Pp25jC+xNF6G2q3NKlYxQPHgOAY+Lf14XPbyUrD7M1mb/BVRNEmj/X12qolellKk6MuqLKBBJKGywxPS/293vO+IItjXP0e0WuVK+dLKQUBYJYBCohehP3MDPuY6cmoIAYWynAovUYbOLhRuoFqV7"
+      "salt": "ZCsbHQyvOpQjM5+BTb9D4w==",
+      "nonce": "2YKaA4t5+GjtzqZd",
+      "data": "0DeVTUFAWnsZiMGdvD/6JUZhDjb0MP2N+vvjSxUppWm8jlCdgkuInYvMyskrKSOuP3F1tg6zJE4LihO1I99rZkLTutXdrVoz8z3imid6f3uNbS5S1BdIyf3lcBHHpUHiqzzM+lYHBFLH407czRuI2cGh1jq/qG7Fh4wXZRDRAGRNTolzfV1/c1kKrxf5/Dr2cgvCpYXotgpm0qg2Gpr+W01iGnjK4rvMDbjkphPIRoBJGy15ukbeMBHgB6k13YjDi5Ue7qIYoFff1Fc40gLe3O/K1lzv4LoEpNB9Gvn/t1yFlqwC4JuNuI4TJprStslzaEYO1ZYHTIv78jEJlPWKCNJBAYJJGG2hWpe1BdHbzA/p4Kazsu7ug2SxVEyBfCUCSXjs2HbDk5yjRwc1LFp+nOo+byxDatcNi3eKM8DQLowRZrN1akVFVnn+0zUcdWRDfF5sd2NjnNF/pwcgFVzevBt9QjqzRHh1TDG1QWUAicfjKyQ12nV5Aj0ay5WlQWjtGUNZWTzRJBRfcS+f5eKUZ2oLcr1AG3ci2+3V"
     }
   ]
 }
