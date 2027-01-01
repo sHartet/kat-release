@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 6009,
-  "versionName": "0.6.9",
-  "file": "HikariCluster-0.6.9-generic.apk",
+  "versionCode": 6012,
+  "versionName": "0.6.12",
+  "file": "HikariCluster-0.6.12-generic.apk",
   "size": 26338960,
-  "sha256": "BA4BD307326024345F81C4A3E114067604ADD29ADEC2F50F12175CB889AEFCA1",
-  "tag": "v0.6.9",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.6.9/HikariCluster-0.6.9-generic.apk",
-  "notes": "KAT 0.6.9：歌词动效继续优化与渲染减负\n\n• 歌词过渡更平缓：\n  - ease-out 指数由 3.2 降到 2.25，并把配套主题的换句时长由 460ms 调整为 520ms，让位移更均匀地分摊到更多帧，避免开头几帧“跳一下”。\n  - 过渡全程统一使用目标槽位的字重与对齐样式，不再在中途切换字体造成视觉顿挫。\n  - 预计算首尾虚拟槽位、复用文本测量 Rect，减少动画期间的每帧对象分配。\n• 背景预合成缓存：\n  - 把连续的前导背景 image（默认底图 + 两层模糊/羽化专辑封面）预合成为一张 1920×720 ARGB 缓存，每帧只绘制一次；仅在封面或封面取色变化时重建。\n  - 动态角色、UI、歌词等后续图层顺序不变；缓存失败会自动回退为逐层绘制。\n• 保留 KAT 0.6.8 的全部能力：七槽倾斜歌词与 lyricMotion、歌词/封面模糊缓存、文件主题包编辑页换角色、0.7.0 的满屏优化版导航与实时星期字段。\n• 模拟器对照（同主题 v1.0.2、各 18 秒稳态）：\n  - 0.6.8：90th 40ms / 95th 48ms，Slow UI thread 67 次。\n  - 0.6.9：90th 36ms / 95th 42ms，Slow UI thread 47 次。\n  - 卡顿率仍约 50%（模拟器宿主波动较大），改善属于小幅；实车手感请以车机实测为准。\n• 配套主题：《白夜信笺》v1.0.2（作者：李青山），兼容 KAT 0.6.9，歌词换句动效 520ms。\n\n版本：0.6.9 / versionCode 6009 / HikariCluster-0.6.9-generic.apk\nSHA-256：BA4BD307326024345F81C4A3E114067604ADD29ADEC2F50F12175CB889AEFCA1\n",
-  "publishedAt": "2027-01-01T08:01:37Z"
+  "sha256": "5cb1c79637a23f77a205d58a1e084080c2717312bbb4006e78cc8eab6711118a",
+  "tag": "v0.6.12",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.6.12/HikariCluster-0.6.12-generic.apk",
+  "notes": "KAT 0.6.12：CarLink 待播歌词在线补全\n\n• CarLink 桥接媒体体验（配套模块 CarLinkKatBridge 1.0.0）：\n  - 适配 CarLink 实车字段：title 为当前歌词、artist 为“歌名 - 歌手”时自动拆分，歌名/歌手保持稳定，当前句逐句滚动显示。\n  - 当 CarLink 未自带完整 LRC 时，用解析出的歌名+歌手+时长向酷我/酷狗/网易云检索完整 LRC，歌词扇面显示当前句及下方待播句；失败时保持逐句显示。\n  - 成功/失败结果内存缓存：同曲重新接入可立即恢复；写回前核对来源/歌名/歌手，不覆盖本地播放器；CarLink 自带 LRC 时优先自带。\n  - 桥接播放时让位本地媒体会话，暂停/断连/4.5 秒心跳超时后自动恢复本地播放器。\n• 保留 KAT 0.6.9 全部能力：七行倾斜歌词与 lyricMotion、背景预合成缓存、歌词/封面模糊缓存、文件主题角色编辑、满屏优化版导航与 clock_weekday 实时星期字段。\n• 兼容说明：CarLink 实车日志确认系统只提供当前句（lyrics=0），待播歌词由车机端联网 LRC 补全；完全不联网时无法在车端生成未收到的后续句。\n• 本次同步上线主题：《星河！蕾姆》v1.0.4（作者：文子）——花瓣随车速盛开（0/35/70/105/140 五档 speedfilm）、去除 speed_pointer 动态弧线、仅保留第二段原生扫针自检、壁纸/动态背景/花瓣层按等比原画重建并修复角色被压扁的比例问题（官网版本号 v1.0.4 / versionCode 1000004）。\n\n版本：0.6.12 / versionCode 6012 / HikariCluster-0.6.12-generic.apk\nSHA-256：5CB1C79637A23F77A205D58A1E084080C2717312BBB4006E78CC8EAB6711118A",
+  "publishedAt": "2027-01-01T13:58:49Z"
 }

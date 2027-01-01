@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "custom-online",
-  "generatedAt": "2026-12-30T19:30:00Z",
+  "generatedAt": "2027-01-01T13:59:00Z",
   "themes": [
     {
       "id": "arrizo8_christmas",
@@ -74,6 +74,18 @@
       "sha256": "72c0ea76b89014f392b706237664f51a16a55339ec7579cf3755713e7e4d0740",
       "preview": "previews/mg_silver_teal.png",
       "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/mg_silver_teal.kat-theme.zip"
+    },
+    {
+      "id": "rem_petal_star",
+      "name": "星河！蕾姆",
+      "author": "文子",
+      "version": "1.0.4",
+      "versionCode": 1000004,
+      "file": "rem_petal_star_xinghe.kat-theme.zip",
+      "size": 9166979,
+      "sha256": "897e0b12da9c2c475c74de8ebd81f3aaf15cf0ccdbf373d172fbd9153828db02",
+      "preview": "previews/rem_petal_star.png",
+      "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/rem_petal_star_xinghe.kat-theme.zip"
     },
     {
       "id": "tiggo9_chiyan",
