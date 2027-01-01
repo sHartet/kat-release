@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 6008,
-  "versionName": "0.6.8",
-  "file": "HikariCluster-0.6.8-generic.apk",
-  "size": 26334864,
-  "sha256": "823F79F578BB7925D2E8D51A2DCD5EB25CC75117612EA76A8E39DEDA9882840D",
-  "tag": "v0.6.8",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.6.8/HikariCluster-0.6.8-generic.apk",
-  "notes": "KAT 0.6.8：歌词运行时增强、流畅度修复与文件主题换角色\n\n• 歌词运行时扩展：\n  - text 元素新增 rotation（绕文字框中心顺时针角度），支持倾斜歌词扇面。\n  - 新增 music_lyric_prev3 / music_lyric_next3，7 槽歌词上下文（prev3..next3，当前句固定在槽 3），原有内置歌词窗口语义保持不变。\n  - 新增 lyricMotion：带 lyricMotion:true 的七行歌词在换句时整组过渡，lyricMotionMs 默认 460ms、强 ease-out 无回弹。\n• 性能优化：\n  - 双层专辑封面高斯模糊缓存改为 LRU，修复每帧重复模糊（模拟器实测中位帧耗时约 97ms → 约 5ms）。\n  - 模糊封面与羽化蒙版预合成 RGBA 缓存，减少每帧全屏 saveLayer / DST_IN。\n  - 媒体轮询像素相同时复用旧封面 Bitmap 引用，避免封面缓存每秒失效。\n• 文件主题包编辑页新增「角色」区：\n  - delivery.json 声明 motion.role=character 的主题可在 KAT 编辑页选择图片 / GIF / MP4 替换角色，或恢复自带角色；草稿保存后生效。\n• 包含此前 0.7.0 的“满屏优化版”导航与实时星期字段 clock_weekday；0.6.7 兼容主题仍可继续使用。\n• 配套主题：《白夜信笺》v1.0.0（作者：李青山），需本 0.6.8 版本，含动态木偶角色、七行倾斜歌词扇面、歌词换句动效、专辑图背景与编辑页换角色。\n\n版本：0.6.8 / versionCode 6008 / HikariCluster-0.6.8-generic.apk\nSHA-256：823F79F578BB7925D2E8D51A2DCD5EB25CC75117612EA76A8E39DEDA9882840D\n",
-  "publishedAt": "2027-01-01T07:19:33Z"
+  "versionCode": 6009,
+  "versionName": "0.6.9",
+  "file": "HikariCluster-0.6.9-generic.apk",
+  "size": 26338960,
+  "sha256": "BA4BD307326024345F81C4A3E114067604ADD29ADEC2F50F12175CB889AEFCA1",
+  "tag": "v0.6.9",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.6.9/HikariCluster-0.6.9-generic.apk",
+  "notes": "KAT 0.6.9：歌词动效继续优化与渲染减负\n\n• 歌词过渡更平缓：\n  - ease-out 指数由 3.2 降到 2.25，并把配套主题的换句时长由 460ms 调整为 520ms，让位移更均匀地分摊到更多帧，避免开头几帧“跳一下”。\n  - 过渡全程统一使用目标槽位的字重与对齐样式，不再在中途切换字体造成视觉顿挫。\n  - 预计算首尾虚拟槽位、复用文本测量 Rect，减少动画期间的每帧对象分配。\n• 背景预合成缓存：\n  - 把连续的前导背景 image（默认底图 + 两层模糊/羽化专辑封面）预合成为一张 1920×720 ARGB 缓存，每帧只绘制一次；仅在封面或封面取色变化时重建。\n  - 动态角色、UI、歌词等后续图层顺序不变；缓存失败会自动回退为逐层绘制。\n• 保留 KAT 0.6.8 的全部能力：七槽倾斜歌词与 lyricMotion、歌词/封面模糊缓存、文件主题包编辑页换角色、0.7.0 的满屏优化版导航与实时星期字段。\n• 模拟器对照（同主题 v1.0.2、各 18 秒稳态）：\n  - 0.6.8：90th 40ms / 95th 48ms，Slow UI thread 67 次。\n  - 0.6.9：90th 36ms / 95th 42ms，Slow UI thread 47 次。\n  - 卡顿率仍约 50%（模拟器宿主波动较大），改善属于小幅；实车手感请以车机实测为准。\n• 配套主题：《白夜信笺》v1.0.2（作者：李青山），兼容 KAT 0.6.9，歌词换句动效 520ms。\n\n版本：0.6.9 / versionCode 6009 / HikariCluster-0.6.9-generic.apk\nSHA-256：BA4BD307326024345F81C4A3E114067604ADD29ADEC2F50F12175CB889AEFCA1\n",
+  "publishedAt": "2027-01-01T08:01:37Z"
 }

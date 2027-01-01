@@ -1,7 +1,7 @@
 {
   "schema": "kat-theme-index/1",
   "category": "builtin-online",
-  "generatedAt": "2027-01-01T07:51:21Z",
+  "generatedAt": "2027-01-01T08:01:37Z",
   "themes": [
     {
       "id": "crimson_rift_orbit",
@@ -115,11 +115,11 @@
       "id": "nocturne_letter",
       "name": "白夜信笺",
       "author": "李青山",
-      "version": "1.0.1",
-      "versionCode": 1000001,
+      "version": "1.0.2",
+      "versionCode": 1000002,
       "file": "nocturne_letter.kat-theme.zip",
-      "size": 5659287,
-      "sha256": "4c42af41b1c5d18155e0d265858501b3ad63045cb5a2c07ddbecce07438c06b7",
+      "size": 5659798,
+      "sha256": "43c139f671a7e168ad9d93e52d5419f5c09d565cc5c56f4156d0ade1cc30cb99",
       "preview": "previews/nocturne_letter.png",
       "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/theme-selfcheck-20261227/nocturne_letter.kat-theme.zip"
     }
