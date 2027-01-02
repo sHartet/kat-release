@@ -1,12 +1,12 @@
 {
   "schema": "kat-update/1",
-  "versionCode": 6013,
-  "versionName": "0.6.13",
-  "file": "HikariCluster-0.6.13-generic.apk",
+  "versionCode": 6014,
+  "versionName": "0.6.14",
+  "file": "HikariCluster-0.6.14-generic.apk",
   "size": 26338960,
-  "sha256": "67c1dfb43710e4326fb715cfe23435fd3d5859f560375eb46d240f152a8df02f",
-  "tag": "v0.6.13",
-  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.6.13/HikariCluster-0.6.13-generic.apk",
-  "notes": "KAT 0.6.13：火力全开模式改用省电前旧版投屏方案\n\n• 火力全开模式（设置→飞屏模式→火力全开）：\n  - 沿用省电改造前（0.5.157/0.5.160）的连续投屏循环：全开时服务与投屏循环始终保持全速运行，不进入泊车待机，不因发动机熄火/数据未知撤屏，也不停止 CarLanSwitch 等相关服务。\n  - 投屏序列回到旧版：10019 唤醒 + CAR_LAN 单次直接 OPEN（不先 CLOSE、不额外等待 1.2 秒补发）+ CAR_LAN 不可用时语音兜底；保留全开的持续重试、丢屏重置与强制唤醒能力。\n  - 若开启全开前已处于泊车待机状态，会先恢复所有被暂停的服务，再继续投屏。\n• 普通/极速模式以及非全开场景下的泊车省电逻辑保持不变。\n• 包含 KAT 0.6.12 全部能力：CarLink 待播歌词在线补全、实车字段适配、歌词/封面缓存与性能优化等。\n• 说明：模拟器已验证全开自动投屏、强制重投正常且 FATAL 0；发动机 OFF 不撤屏/不待机以及 CAR_LAN 单次 OPEN（不补发）行为需在实车环境验证。\n\n版本：0.6.13 / versionCode 6013 / HikariCluster-0.6.13-generic.apk\nSHA-256：67C1DFB43710E4326FB715CFE23435FD3D5859F560375EB46D240F152A8DF02F",
-  "publishedAt": "2027-01-02T05:26:15Z"
+  "sha256": "d7ca8e1f1f5d2cdfada696dd1cba52fa62635453a617ed91b3b094fdabc3bbb9",
+  "tag": "v0.6.14",
+  "url": "https://gitee.com/mumumumumumumu/kat-release/releases/download/v0.6.14/HikariCluster-0.6.14-generic.apk",
+  "notes": "KAT 0.6.14：主题制作 Skill 同步 v2.4 · 修复二维码下载\n\n• “其它功能 → 主题制作 Skill”界面版本更新为 v2.4。\n• 二维码下载地址改到独立固定的 skill 发布（GitHub tag：kat-skill），与 APK 发行版解耦；以后发布新版 APK 但未附带 skill 时，二维码也不会再 404。\n• 对应 Skill v2.4：新增 speedfilm 正式文档/schema、壁纸比例(8:3)与派生层同步规范、纯透明 RGBA 速度状态帧检查、用 WebP demo 保留第二段自检的做法（详见 kat-theme-maker-v2.4.zip）。\n• 保留 KAT 0.6.13 的火力全开模式省电前旧版投屏方案，以及 KAT 0.6.12 的全部能力。\n• 说明：主题制作 Skill 下载请使用 App 内二维码；APK 仍按常规更新。\n\n版本：0.6.14 / versionCode 6014 / HikariCluster-0.6.14-generic.apk\nSHA-256：D7CA8E1F1F5D2CDFADA696DD1CBA52FA62635453A617ED91B3B094FDABC3BBB9\n主题制作 Skill：kat-theme-maker-v2.4.zip（284,755B）\nSHA-256：095E6EF593CC44158A5A65AE418D2E91C58CD7C0498BA9AEB6A1345AF3D6A193",
+  "publishedAt": "2027-01-02T05:38:36Z"
 }
